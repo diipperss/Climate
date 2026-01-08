@@ -4,7 +4,7 @@ const Navbar = () => {
 
   return (
     <header>
-      <div className="container">
+      <div className="container" style={{backgroundColor:"azure"}}>
         <Link to="/">
           <h1>DBS Climate Portal</h1>
         </Link>
