@@ -27,10 +27,51 @@
 .card:active {
   transform: scale(0.95) rotateZ(1.7deg);
 }
-
+.home{
+    display:flex;
+    flex-direction: column;
+    gap: 50px;
+}
 .Company{
     display:flex;
     flex-direction: row;
     gap: 50px;
     
+}
+.options{
+    display:flex;
+    flex-direction: row;
+    margin-inline-start: 30%;
+    margin-block-start: 5%;
+}
+.opt{
+    box-sizing: border-box;
+    width: 100px;
+    height: 40px;
+    background: #212121;
+    border: 1px solid #616161;
+    box-shadow: 12px 17px 51px rgba(0, 0, 0, 0.22);
+    backdrop-filter: blur(6px);
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.5s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    user-select: none;
+    color: white;
+}
+.opt:hover {
+  border: 1px solid black;
+  transform: scale(1.05);
+}
+
+.opt:active {
+  transform: scale(0.95) rotateZ(1.7deg);
+}
+
+
+.table{
+    display:flex;
+    flex-direction: row;
 }
